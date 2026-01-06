@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <h2>change paragraph text on button click</h2>
+        <p id="paragraph">This is the original text.</p>
+        <button id="button">Click Me</button>
+        <script>
+            const button = document.getElementById("button");
+            const paragraph = document.getElementById("paragraph");
+
+            button.addEventListener("click",function() {
+                paragraph.innerText = "The text has been changed!";
+
+            });
+        </script>
+    </body>
+</html>

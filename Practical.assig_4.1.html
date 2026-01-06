@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+
+        <h2>check if a number is even</h2>
+
+        <input type="number" id="numb" placeholder="enter a  number..">
+
+        <button onclick="checkEven()">check</button>
+
+        <p id="result"></p>
+
+        <script>
+
+            let isEven = (num) => num %2===0;
+
+            function checkEven() {
+
+                const num = parseInt(document.getElementById("numb").value);
+
+                document.getElementById("result").innerHTML =
+                num + (isEven(num) ? "is even." : "is not even");
+            }
+
+        </script>
+
+
+    </body>
+</html>

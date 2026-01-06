@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Sum of Array </title>
+    </head>
+    <body>
+
+        <h2> Sum of numbers in an Array</h2>
+
+        <p id="result"></p>
+
+        <script>
+            let arr = [2,5,6,8,5,8,9,5,6,8,4,5,89,87,95,46,];
+            let sum = 0;
+
+            for (let i = 0; i < arr.length; i++) {
+                sum +=arr[i];
+            }
+
+            document.getElementById("result").innerHTML =
+            "Array: " + arr.join("-") + "<br>" +
+            "sum of all numbers: " + sum;
+        </script>
+    </body>
+</html>
