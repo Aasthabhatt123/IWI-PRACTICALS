@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        canvas {
+            border: 2px solid black;
+            margin-top: 10px;
+            background: #fff;
+        }
+    </style>
+</head>
+<body>
+    <h3>Canvas Shapes: Parallelogram, Diamond, Triangle</h3>
+    <canvas id="canvas" width="400" height="300"></canvas>
+    <script>
+        const canvas = document.getElementById("canvas");
+        const draw = canvas.getContext("2d");
+        draw.beginPath();
+        draw.moveTo(50, 50);      
+        draw.lineTo(150, 50);     
+        draw.lineTo(120, 120);   
+        draw.lineTo(20, 120);     
+        draw.closePath();
+        draw.fillStyle = "lightblue";
+        draw.fill();
+        draw.strokeStyle = "black";
+        draw.stroke();
+        draw.beginPath();
+        draw.moveTo(250, 80);    
+        draw.lineTo(290, 130);   
+        draw.lineTo(250, 180);   
+        draw.lineTo(210, 130); 
+        draw.closePath();
+        draw.fillStyle = "pink";
+        draw.fill();
+        draw.strokeStyle = "black";
+        draw.stroke();
+        draw.beginPath();
+        draw.moveTo(100, 200);   
+        draw.lineTo(200, 200);  
+        draw.lineTo(150, 120);   
+        draw.closePath();
+        draw.fillStyle = "lightgreen";
+        draw.fill();
+        draw.strokeStyle = "black";
+        draw.stroke();
+    </script>
+
+</body>
+</html>

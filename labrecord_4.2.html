@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show/Hide and Toggle Class Example</title>
+    <style>
+        .highlight {
+            color: white;
+            background-color: royalblue;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<h2>Show / Hide Elements and Toggle CSS Class Using JavaScript</h2>
+<p id="myText" class="">This text will be shown, hidden, and styled using JavaScript.</p>
+<button onclick="showText()">Show</button>
+<button onclick="hideText()">Hide</button>
+<button onclick="toggleStyle()">Toggle Style Class</button>
+<script>
+    function showText() {
+        document.getElementById("myText").classList.remove("hidden");
+    }
+    function hideText() {
+        document.getElementById("myText").classList.add("hidden");
+    }
+    function toggleStyle() {
+        document.getElementById("myText").classList.toggle("highlight");
+    }
+</script>
+</body>
+</html>

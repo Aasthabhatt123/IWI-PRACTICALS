@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Defined Functions and Scope</title>
+</head>
+<body>
+<h2>User-Defined Functions and Variable Scope Demonstration</h2>
+<p id="result"></p>
+<script>
+    let output = "";
+    function greet() {
+        output += "Hello, welcome to JavaScript Functions!<br>";
+    }
+    function addNumbers(a, b) {
+        return a + b;
+    }
+    function scopeDemo() {
+        var x = 10;        
+        let y = 20;        
+        const z = 30;    
+        output += "<br>Inside function:<br>";
+        output += "var x = " + x + "<br>";
+        output += "let y = " + y + "<br>";
+        output += "const z = " + z + "<br>";
+        if (true) {
+            var x = 50; 
+            let y = 60; 
+            const z = 70; 
+            output += "<br>Inside block:<br>";
+            output += "var x (updated) = " + x + "<br>";
+            output += "let y (block only) = " + y + "<br>";
+            output += "const z (block only) = " + z + "<br>";}
+        output += "<br>Outside block (still inside function):<br>";
+        output += "var x = " + x + "<br>"; 
+        output += "let y = 20 (original let unaffected)<br>";
+        output += "const z = 30 (original const unaffected)<br>";}
+    greet();
+    output += "<br>Addition Result (10 + 5): " + addNumbers(10, 5) + "<br><br>";
+    scopeDemo();
+    document.getElementById("result").innerHTML = output;
+</script>
+</body>
+</html>
